@@ -1,7 +1,7 @@
-#1.Escopo do Projeto
+# 1.Escopo do Projeto
 Delimitar as características do projeto. Descrever o que se trata,deixando claro o contexto abordado.
 
-#2.Problema
+# 2.Problema
 ## 2.1 instruçao do Problema
 
 |---------|--------|
