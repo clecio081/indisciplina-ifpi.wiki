@@ -6,7 +6,7 @@ Delimitar as características do projeto. Descrever o que se trata,deixando clar
 
 ||      |
 |---------|--------|
-| o problema é |          |
+| o problema é | dificuldade no acesso ao sistema de notas do aluno |
 |O que acontece|      |
 |O impacto do problema é |  |
 |Uma solução seria|   |	
